@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+
+# Secrets
+.env
+.env.local
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OCR temp files
+tmp/
+eng.traineddata.gz
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,24 @@
+# Expo / React Native
+node_modules/
+.expo/
+dist/
+web-build/
+build/
+
+# Android
+android/
+*.apk
+*.aab
+
+# iOS
+ios/
+
+# Secrets
+.env
+.env.local
+
+# Logs
+*.log
+
+# Other
+.DS_Store
